@@ -1,16 +1,19 @@
-<img alt="gif" src="https://i.imgur.com/ScSrXXZ.gif" width="100%"/> </br>
+# Pedro Abreu · Android developer
 
-# <div align="center">Android Developer at <a href="https://www.dexpay.com.br/" target="blank"><img height="20" src="https://i.imgur.com/csPNYAu.png"/></a></div>
+I build Android apps for payments and point-of-sale terminals in Brazil. I work with Kotlin, Jetpack Compose and Coroutines, with a focus on what happens when a payment outlives the screen that started it.
 
-##### <div align="">Main Skills:</div>
+## [Checkout Replay](https://github.com/PedroAbreu-Dev/PedroAbreu-Dev/tree/main/lab/checkout-replay)
 
-<div>
-<a href="https://www.android.com/" target="blank"><img height="30" src="https://img.shields.io/badge/Android-50B15E?&logo=android&logoColor=white&logoWidth=15"/></a>
-<a href="https://kotlinlang.org/" target="blank"><img height="30" src="https://img.shields.io/badge/Kotlin-5635B1?&logo=Kotlin&logoColor=white&logoWidth=10"/></a>
-<a href="https://developer.android.com/jetpack" target="blank"><img height="30" src="https://img.shields.io/badge/Compose-5185EB?&logo=jetpack-compose&logoColor=white&logoWidth=12"/></a>
-<a href="https://www.jetbrains.com/kotlin-multiplatform/" target="blank"><img height="30" src="https://img.shields.io/badge/Koltin Multiplataform-5635B1?&logo=kotlin&logoColor=white&logoWidth=10"/></a>
-<a href="https://github.com/JetBrains/compose-multiplatform" target="blank"><img height="30" src="https://img.shields.io/badge/Compose Multiplataform-5185EB?&logo=jetpack-compose&logoColor=white&logoWidth=12"/></a>
-</div>
+**Can Grok find a sequence of Android events that prints a receipt twice?**
 
+This Kotlin/JVM experiment lets Grok propose test cases. A local runner checks each case against three deliberately faulty implementations and reduces failures to short, reproducible steps.
 
+[![One approval is delivered again after Activity recreation. A screen-local flag causes a second receipt.](https://raw.githubusercontent.com/PedroAbreu-Dev/PedroAbreu-Dev/main/lab/checkout-replay/docs/replay.svg)](https://github.com/PedroAbreu-Dev/PedroAbreu-Dev/tree/main/lab/checkout-replay)
 
+[Run the demo](https://github.com/PedroAbreu-Dev/PedroAbreu-Dev/tree/main/lab/checkout-replay#run-it-locally) · [Read the Kotlin reducer](https://github.com/PedroAbreu-Dev/PedroAbreu-Dev/blob/main/lab/checkout-replay/src/main/kotlin/Checkout.kt) · [Try the Grok prompt](https://github.com/PedroAbreu-Dev/PedroAbreu-Dev/blob/main/lab/checkout-replay/docs/prompt.md)
+
+## Android work
+
+- **Payments** · Pix, card transactions and split payments on Android terminals.
+- **UI** · Migrating XML screens to Jetpack Compose and modeling UI state with Flow.
+- **Architecture** · Modular Android apps, local persistence with Room and API clients with Retrofit.

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 365" width="1080" height="365" role="img" aria-labelledby="title desc">
+  <title id="title">Checkout Replay — one payment, two receipts</title>
+  <desc id="desc">Approval, Activity recreation, then a repeated approval. The reference keeps one receipt. A flag kept only in the Activity allows a duplicate.</desc>
+  <rect width="1080" height="365" rx="22" fill="#0f192b"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <g fill="#64e5c0">
+      <path d="M39 59v-24l18 12zm20 0v-24l18 12z"/>
+      <text x="94" y="55" font-size="22" font-weight="700" letter-spacing="2">CHECKOUT REPLAY</text>
+    </g>
+    <text x="1040" y="55" text-anchor="end" fill="#adbfda" font-size="22">Android lifecycle</text>
+    <path d="M40 83h1000" stroke="#34445e" stroke-width="2"/>
+    <path d="M362 117h563" stroke="#617b9c" stroke-width="3"/>
+    <g fill="#0f192b" stroke="#99bafc" stroke-width="4">
+      <circle cx="362" cy="117" r="9"/><circle cx="642" cy="117" r="9"/><circle cx="925" cy="117" r="9"/>
+    </g>
+    <g fill="#eaf1ff" font-size="25" text-anchor="middle" font-weight="700">
+      <text x="362" y="164">Approved</text>
+      <text x="642" y="164">Recreated</text>
+      <text x="925" y="164">Approved again</text>
+    </g>
+    <rect x="40" y="192" width="1000" height="60" rx="10" fill="#19283e"/>
+    <rect x="40" y="265" width="1000" height="60" rx="10" fill="#19283e"/>
+    <rect x="811" y="265" width="229" height="60" rx="10" fill="#502a34"/>
+    <rect x="811" y="192" width="229" height="60" rx="10" fill="#143b3b"/>
+    <g font-size="24" fill="#c4d1e7">
+      <text x="62" y="230">Reference</text>
+      <text x="62" y="304">Activity flag</text>
+      <g text-anchor="middle">
+        <text x="362" y="230">1 receipt</text><text x="642" y="230">1 receipt</text>
+        <text x="362" y="304">1 receipt</text><text x="642" y="304">1 receipt</text>
+        <text x="925" y="230" fill="#64e5c0" font-weight="700">1 receipt</text>
+        <text x="925" y="304" fill="#ffa29b" font-weight="700">2 receipts</text>
+      </g>
+    </g>
+  </g>
+</svg>
