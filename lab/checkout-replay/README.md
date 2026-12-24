@@ -10,6 +10,14 @@ This is a Kotlin/JVM experiment with synthetic events. Grok proposes short test 
 
 [Read the reducer](src/main/kotlin/Checkout.kt) · [Inspect the Grok client](src/main/kotlin/Grok.kt) · [Copy the challenge](docs/prompt.md)
 
+## Grok on the web · 24 December 2026
+
+The [first six cases](runs/2026-12-24/baseline.json) exposed a late approval and a stale poll. They included duplicate approvals and Activity recreation in separate traces. The receipt bug needs those events to interact.
+
+In a fresh chat with a targeted hint, the [second suite](runs/2026-12-24/hinted.json) included `APPROVED → RECREATE → APPROVED`. Kotlin reproduced two receipts for one payment. The first suite exposed **2/3 faults** and the second exposed **3/3**.
+
+[Compare prompts, inspect both responses and replay the results](runs/2026-12-24/)
+
 ## Run it locally
 
 Use JDK 21. The Gradle wrapper downloads Gradle and dependencies on first use. The default demo and the tests make no model calls.
@@ -39,7 +47,7 @@ The runner accepts up to six independent traces of one to six events each. It re
 
 ## Offline results
 
-`./gradlew -q run --args=search` enumerates every nonempty sequence up to length six over four events. This run is a deterministic baseline. It measures the simulated defects only. The Grok client has been tested with mocked responses and there is no live model score here.
+`./gradlew -q run --args=search` enumerates every nonempty sequence up to length six over four events. This run is a deterministic baseline. It measures the simulated defects only. The live runs above used Grok web chat. The separate API client is covered by mocked responses.
 
 ```text
 5460 synthetic traces | length 1..6
@@ -61,5 +69,7 @@ For a submitted suite the runner first checks the original traces. It then tries
 This model follows a single attempt. It treats approval as final, counts receipt emissions and ignores refunds, multiple attempts and process recovery. It simulates Activity recreation with a discrete event. It cannot establish the correctness of an Android app or payment processor.
 
 [Domain tests](src/test/kotlin/CheckoutTest.kt) cover the reference behavior across all 5,460 traces, the three faults and shrinking. [Client tests](src/test/kotlin/GrokTest.kt) exercise the request contract and simulated Responses API payloads.
+
+[Replay tests](src/test/kotlin/CapturedSuiteTest.kt) verify the scores from both saved Grok responses without a network call.
 
 This sample was developed with AI assistance using synthetic data.

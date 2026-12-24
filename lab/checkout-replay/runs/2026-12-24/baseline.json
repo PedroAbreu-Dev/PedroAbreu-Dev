@@ -1,0 +1,10 @@
+{
+  "traces": [
+    ["TIMEOUT", "APPROVED"],
+    ["APPROVED", "APPROVED"],
+    ["RECREATE", "APPROVED"],
+    ["APPROVED", "RECREATE"],
+    ["PENDING", "APPROVED", "PENDING"],
+    ["TIMEOUT", "RECREATE", "APPROVED"]
+  ]
+}
